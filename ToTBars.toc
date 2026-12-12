@@ -2,7 +2,8 @@
 ## Title: ToTBars
 ## Notes: Standalone target-of-target nameplate bars (no Plater required)
 ## Author: You
-## Version: 1.0
+# Version: 1.0
+## Version: @project-version@
 ## SavedVariables: ToTBarsDB
 
 ToTTracker.lua
